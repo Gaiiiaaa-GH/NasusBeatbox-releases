@@ -18,6 +18,11 @@ Windows affichera « Windows a protégé votre ordinateur » au premier lancemen
 l'exe n'est pas signé, un certificat étant payant. Clique sur **Informations
 complémentaires**, puis **Exécuter quand même**. Une seule fois.
 
+**Windows 11 :** si « Le Contrôle intelligent des applications » bloque l'installation,
+il n'existe aucune exception possible pour une seule app. Sécurité Windows → Contrôle
+des applications et du navigateur → Paramètres du Contrôle intelligent des applications
+→ **Désactivé**. L'antivirus reste actif, et c'est à faire une seule fois par PC.
+
 ## Au premier démarrage
 
 L'application demande comment tu veux t'en servir :
@@ -26,7 +31,9 @@ L'application demande comment tu veux t'en servir :
   déjà installée, et c'est fini.
 - **Tout seul** — tes comptes restent dans un fichier sur ton PC. Rien à créer
   nulle part. Ajoute ta propre clé API Riot si tu veux que les rangs se mettent à jour
-  seuls ; sans elle, l'app range tes comptes et les lance.
+  seuls ; sans elle, l'app range tes comptes et les lance. Pense à exporter de temps en
+  temps une **sauvegarde .nasus** (bouton « Sauvegarde ») et à la ranger hors du PC :
+  c'est elle qui te rendra tout après une réinitialisation de Windows.
 
 ## Mises à jour
 
